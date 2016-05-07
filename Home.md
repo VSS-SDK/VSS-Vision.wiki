@@ -7,7 +7,9 @@ The VSS-Vision is a system of computer vision builded on Linux and designed for 
 
 > **GUI:** The system provide a graphical user interface to simplify the interaction like change camera mode, build a configuration of colors of both teams (or only one).
 
-> **Data persistence:** The system have a simple data storage that saves the calibration and configurations of teams, facilitating the interaction.
+> **Data persistence:** The system provide a simple data storage that saves the calibration and configurations of teams, facilitating the interaction.
+
+> **3D ambience:** The system provide a 3D world.
 
 How VSS-Vision work?
 --------------------
