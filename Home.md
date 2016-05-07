@@ -1,6 +1,6 @@
 What is VSS-Vision?
 -------------------
-The VSS-Vision is a system of computer vision designed for the tracking of robots, specially for the category [IEEE Very Small Size Soccer][vss].
+The VSS-Vision is a system of computer vision designed for the tracking of robots, specially for the category of robot soccer [IEEE Very Small Size Soccer][vss].
 
 How VSS-Vision work?
 --------------------
@@ -13,7 +13,7 @@ Why should I use VSS-Vision ?
 [sirface]: https://www.facebook.com/sirlab.faeterj/
 [siryou]: https://www.youtube.com/channel/UCLXQhza5oA2EJYsYDbr41ZQ
 [sirlink]: https://www.linkedin.com/company/sir-lab
-[vss]: http://www.cbrobotica.org/
+[vss]: http://www.cbr09.fei.edu.br/Regras/VerySmall2008_en.pdf
 [protobuf]: https://developers.google.com/protocol-buffers/
 [zmq]: http://zeromq.org/
 [opencv]: http://opencv.org/
