@@ -9,7 +9,7 @@ The VSS-Vision is a system of computer vision builded on Linux and designed for 
 
 > **Data persistence:** The system provide a simple data storage that saves the calibration and configurations of teams, facilitating the interaction.
 
-> **3D ambience:** The system provide a 3D world.
+> **3D ambience:** The system provide a 3D world with a replica of field, ball and robots.
 
 How VSS-Vision work?
 --------------------
