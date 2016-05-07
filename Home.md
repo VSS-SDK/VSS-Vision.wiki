@@ -5,7 +5,9 @@ The VSS-Vision is a system of computer vision builded on Linux and designed for 
 **Features**
 > **Calibration:** The system provide an ambience of calibration where is possible calibrate a rotation in Axis Y (Yaw) of camera, two points of cut denominated top and bottom point of the image and the colors: orange, blue, yellow, red, green, pink, purple and brown. The system check and list all cameras USB connected in any Linux Distros, it's possible use these cameras and use images JPG saved on the folder "/src/vision/Utils/Images".
 
-> **GUI:** The system provide a graphics user interface to simplify the interation
+> **GUI:** The system provide a graphical user interface to simplify the interaction like change camera mode, build a configuration of colors of both teams (or only one).
+
+> **Data persistence:** The system have a simple data storage that saves the calibration and configurations of teams, facilitating the interaction.
 
 How VSS-Vision work?
 --------------------
