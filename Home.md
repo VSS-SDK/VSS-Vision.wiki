@@ -1,5 +1,5 @@
-Oque é o VSS-Vision?
---------------------
+### Oque é o VSS-Vision? ###
+
 O VSS-Vision é um sistema de visão computacional construído em cima do SO Linux e feito para o rastreamento de objetos, especialmente robôs e uma bola golfe para a categoria de futebol de robôs [IEEE Very Small Size Soccer][vss]. O mesmo faz parte de um framework que está sendo desenvolvido para a categoria, que consiste em:
 
 > Um programa de Visão Computacional global para a categoria, o [VSS-Vision][vss-vision];
@@ -12,8 +12,8 @@ O VSS-Vision é um sistema de visão computacional construído em cima do SO Lin
 
 Mais informações sobre o framework podem ser encontradas em [sirlab.github.io][sirlab_site].
 
-Funcionamento
--------------
+### Funcionamento ###
+
 O funcionamento do programa, isto é, como escolher uma câmera, calibrar uma cor, calibrar o campo, definir as cores de cada time e iniciar o rastreamento, pode ser visto em [Working][working].
 
 [gpl3]: http://www.gnu.org/licenses/gpl-3.0/
