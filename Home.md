@@ -1,6 +1,18 @@
-What is VSS-Vision?
--------------------
-The VSS-Vision is a system of computer vision builded on Linux and designed for the tracking of robots, specially for the category of robot soccer [IEEE Very Small Size Soccer][vss]. 
+Oque é o VSS-Vision?
+--------------------
+O VSS-Vision é um sistema de visão computacional construído em cima do SO Linux e feito para o rastreamento de robôs, especialmente para a categoria de futebol de robôs [IEEE Very Small Size Soccer][vss]. O mesmo faz parte de um framework que está sendo desenvolvido para a categoria, que consiste em:
+
+> Um programa de Visão Computacional global para a categoria, o [VSS-Vision][vss-vision];
+
+> Um simulador para a categoria, o [VSS-Simulator][vss-simulator];
+
+> Um visualizador de estados em 3D para categoria, o [VSS-Viewer][vss-viewer];
+
+> Uma base de estratégia que pode ser utilizada para obter e enviar dados dos três projetos citados, o [VSS-SampleStrategy][vss-sample].
+
+Mais informações sobre o framework podem ser encontradas em [sirlab.github.io][sirlab_site].
+
+
 
 **Features**
 > **Calibration:** The system provide an ambience of calibration where is possible calibrate a rotation in Axis Y (Yaw) of camera, two points of cut denominated top and bottom point of the image and the colors: orange, blue, yellow, red, green, pink, purple and brown. The system check and list all cameras USB connected in any Linux Distros, it's possible use these cameras and use images JPG saved on the folder "/src/vision/Utils/Images".
@@ -31,3 +43,8 @@ Why should I use VSS-Vision ?
 [travis]: https://travis-ci.org/SIRLab/VSS-Vision
 [samplestrategy]: https://github.com/SIRLab/VSS-SampleStrategy
 [install]: https://github.com/SIRLab/VSS-Vision/blob/master/INSTALL.md
+
+[vss-vision]: https://github.com/SIRLab/VSS-Vision
+[vss-simulator]: https://github.com/SIRLab/VSS-Simulator
+[vss-viewer]: https://github.com/SIRLab/VSS-Viewer
+[vss-sample]: https://github.com/SIRLab/VSS-SampleStrategy
