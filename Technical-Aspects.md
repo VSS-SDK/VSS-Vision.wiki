@@ -2,15 +2,30 @@
 
 #### Algoritmo de Visão Computacional ####
 
-**Biblioteca:**
+**Biblioteca:** [OpenCV][opencv]
 
-**Espaço de Cores:**
+**Espaço de Cores:** HSV
 
-**Detecção de Blobs:**
+**Detecção de Blobs:** 
 
 **Otimização de Seccionamento:**
 
 **Filtro de Kalman:** 
 
 #### Interface Gráfica ####
+[Qt][qt]
+
 #### Interface de Envio ####
+[Protobuf][protobuf]
+
+[ZMQ][zmq]
+
+#### Persistência de Dados ####
+[SQLite][sqlite]
+
+
+[qt]: https://www.qt.io/
+[protobuf]: https://developers.google.com/protocol-buffers/
+[zmq]: http://zeromq.org/
+[opencv]: http://opencv.org/
+[sqlite]: https://www.sqlite.org/
