@@ -14,7 +14,7 @@ Mais informações sobre o framework podem ser encontradas em [sirlab.github.io]
 
 Funcionamento
 -------------
-O funcionamento do programa pode ser visto em [Working][working].
+O funcionamento do programa, isto é, como escolher uma câmera, calibrar uma cor, calibrar o campo, definir as cores de cada time e iniciar o rastreamento, pode ser visto em [Working][working].
 
 [gpl3]: http://www.gnu.org/licenses/gpl-3.0/
 [sirface]: https://www.facebook.com/sirlab.faeterj/
