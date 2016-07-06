@@ -12,6 +12,9 @@ O VSS-Vision é um sistema de visão computacional construído em cima do SO Lin
 
 Mais informações sobre o framework podem ser encontradas em [sirlab.github.io][sirlab_site].
 
+Funcionamento
+-------------
+O funcionamento do programa pode ser visto em [Working][working].
 
 [gpl3]: http://www.gnu.org/licenses/gpl-3.0/
 [sirface]: https://www.facebook.com/sirlab.faeterj/
@@ -32,3 +35,4 @@ Mais informações sobre o framework podem ser encontradas em [sirlab.github.io]
 [vss-viewer]: https://github.com/SIRLab/VSS-Viewer
 [vss-sample]: https://github.com/SIRLab/VSS-SampleStrategy
 [sirlab_site]: http://sirlab.github.io/vss.html
+[working]: https://github.com/SIRLab/VSS-Vision/wiki/Working
