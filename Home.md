@@ -13,8 +13,10 @@ O VSS-Vision é um sistema de visão computacional construído em cima do SO Lin
 Mais informações sobre o framework podem ser encontradas em [sirlab.github.io][sirlab_site].
 
 ### Funcionamento ###
-
 O funcionamento do programa, isto é, como escolher uma câmera, calibrar uma cor, calibrar o campo, definir as cores de cada time e iniciar o rastreamento, pode ser visto em [Working][working].
+
+### Aspectos Técnicos ###
+O aspectos técnicos de implementação, isto é, técnicas de programação, metodologias empregadas e soluções, podem ser vistos em [Technical Aspects][tech].
 
 [gpl3]: http://www.gnu.org/licenses/gpl-3.0/
 [sirface]: https://www.facebook.com/sirlab.faeterj/
@@ -36,3 +38,4 @@ O funcionamento do programa, isto é, como escolher uma câmera, calibrar uma co
 [vss-sample]: https://github.com/SIRLab/VSS-SampleStrategy
 [sirlab_site]: http://sirlab.github.io/vss.html
 [working]: https://github.com/SIRLab/VSS-Vision/wiki/Working
+[tech]: https://github.com/SIRLab/VSS-Vision/wiki/Technical-Aspects
