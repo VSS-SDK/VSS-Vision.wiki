@@ -31,3 +31,4 @@ Mais informações sobre o framework podem ser encontradas em [sirlab.github.io]
 [vss-simulator]: https://github.com/SIRLab/VSS-Simulator
 [vss-viewer]: https://github.com/SIRLab/VSS-Viewer
 [vss-sample]: https://github.com/SIRLab/VSS-SampleStrategy
+[sirlab_site]: http://sirlab.github.io/vss.html
