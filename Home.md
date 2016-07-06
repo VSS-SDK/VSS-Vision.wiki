@@ -12,22 +12,25 @@ O VSS-Vision é um sistema de visão computacional construído em cima do SO Lin
 
 Mais informações sobre o framework podem ser encontradas em [sirlab.github.io][sirlab_site].
 
+Aspectos Técnicos
+-----------------
 
+#### Input Data (Entrada de Dados) ####
+Nessa seção é escolhido a entrada de dados do sistema, ou seja, as imagens que iram alimentar o algorimo de visão computacional, existem três opções: Camera, Imagem salva e Video Salvo. Como pode ser visto na figura abaixo.
 
-**Features**
-> **Calibration:** The system provide an ambience of calibration where is possible calibrate a rotation in Axis Y (Yaw) of camera, two points of cut denominated top and bottom point of the image and the colors: orange, blue, yellow, red, green, pink, purple and brown. The system check and list all cameras USB connected in any Linux Distros, it's possible use these cameras and use images JPG saved on the folder "/src/vision/Utils/Images".
+![screenshot 1](https://raw.githubusercontent.com/SIRLab/VSS-Vision/master/images/input_data.png)
 
-> **GUI:** The system provide a graphical user interface to simplify the interaction like change camera mode, build a configuration of colors of both teams (or only one).
+O sistema automáticamente reconhece qualquer camera USB conectada a qualquer distro Linux (Testado em Ubuntu 14.04, Ubuntu 16.04, Debian 8, Fedora 21 e Raspbian), caso não haja nenhuma camera o mesmo desabilita a opção de escolha. O mesmo funciona para as imagens salvas e videos salvos, o programa procura imagens no diretório **VSS-Vision/src/images** e videos em **VSS-Vision/src/videos**.
 
-> **Data persistence:** The system provide a simple data storage that saves the calibration and configurations of teams, facilitating the interaction.
+#### Calibrate Colors (Calibrar Cores) ####
+O sistema possibilita a calibragem de 8 cores, Laranja, Amarelo, Azul, Vermelho, Verde, Rosa, Roxo, Marrom. Após o usuário escolher uma cor para calibrar o mesmo deve encontrar um intervalo de cor, no espaço de cores HSV, que represente-a. Ao clicar na tela com o botão direito o sistema da um zoom na área para ajuste fino. Um exemplo de calibragem pode ser visto abaixo.
 
-> **3D ambience:** The system provide a 3D world with a replica of field, ball and robots.
+![screenshot 2](https://raw.githubusercontent.com/SIRLab/VSS-Vision/master/images/calibrate.png)
 
-How VSS-Vision work?
---------------------
+#### Execution Config (Configuração dos Times) ####
+Nessa seção é escolhido a configuração de cores dos times, ou seja, as cores primarias: Azul e Amarelo, e as cores secundárias de cada robôs, se existente. Um exemplo de configuração pode ser visto abaixo.
 
-Why should I use VSS-Vision ?
------------------------------
+![screenshot 3](https://raw.githubusercontent.com/SIRLab/VSS-Vision/master/images/exec_conf.png)
 
 
 [gpl3]: http://www.gnu.org/licenses/gpl-3.0/
