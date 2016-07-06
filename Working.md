@@ -14,7 +14,7 @@ O sistema possibilita a calibragem de 8 cores, Laranja, Amarelo, Azul, Vermelho,
 ![screenshot 2](https://raw.githubusercontent.com/SIRLab/VSS-Vision/master/images/calibrate.png)
 
 #### Execution Config (Configuração dos Times) ####
-Nessa seção é escolhido a configuração de cores dos times, ou seja, as cores primarias: Azul e Amarelo, e as cores secundárias de cada robôs, se existente. Um exemplo de configuração pode ser visto abaixo.
+Nessa seção é escolhido a configuração de cores dos times, ou seja, as cores primarias: Azul e Amarelo, e as cores secundárias de cada robôs, se existente. Os limites utilizados no rastreamento são os mesmos definidos na seção de Calibragem de Cores. Um exemplo de configuração pode ser visto abaixo.
 
 ![screenshot 3](https://raw.githubusercontent.com/SIRLab/VSS-Vision/master/images/exec_conf.png)
 
