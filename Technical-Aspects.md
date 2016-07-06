@@ -1,6 +1,6 @@
-Aspectos Técnicos
------------------
-### Algoritmo de Visão Computacional ###
+### Aspectos Técnicos ###
+
+#### Algoritmo de Visão Computacional ####
 
 **Biblioteca:**
 
@@ -12,5 +12,5 @@ Aspectos Técnicos
 
 **Filtro de Kalman:** 
 
-### Interface Gráfica ###
-### Interface de Envio ###
+#### Interface Gráfica ####
+#### Interface de Envio ####
