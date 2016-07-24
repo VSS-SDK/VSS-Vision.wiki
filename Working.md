@@ -23,6 +23,6 @@ Nessa seção é escolhido a configuração de cores dos times, ou seja, as core
 ![screenshot 4](https://raw.githubusercontent.com/SIRLab/VSS-Vision/master/images/exec_conf.png)
 
 #### Execution (Execução) ####
-Após selecionar uma entrada e dados e definido a configuração dos times, o rastreamento dos objetos em campo pode ser iniciado. Um exemplo de funcionamento pode ser visto abaixo.
+Após selecionar uma entrada de dados e definido a configuração dos times, o rastreamento dos objetos em campo pode ser iniciado. Um exemplo de funcionamento pode ser visto abaixo.
 
 ![screenshot 5](https://raw.githubusercontent.com/SIRLab/VSS-Vision/master/images/run.png)
